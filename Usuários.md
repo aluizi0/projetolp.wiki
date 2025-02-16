@@ -1,5 +1,3 @@
-# Usuários
-
 A Wiki do **P2P Rust** é destinada a diversos perfis de usuários, incluindo:
 
 - **Desenvolvedores Rust** – Interessados em redes P2P e arquitetura distribuída.
