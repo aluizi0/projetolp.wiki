@@ -9,4 +9,4 @@ A Wiki do **P2P Rust** é destinada a diversos perfis de usuários, incluindo:
 Cada grupo pode contribuir com melhorias no código, documentação ou testes, fortalecendo a comunidade do projeto **P2P Rust**.
 
 ---
-📢 [Voltar para a Home](https://github.com/aluizi0/projetolp/wiki/Home-Wiki)
+📢 [Voltar para a Home](https://github.com/aluizi0/projetolp/wiki/Home)
