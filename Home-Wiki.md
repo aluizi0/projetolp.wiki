@@ -1,9 +1,9 @@
-# P2P Rust Wiki
+## P2P Rust Wiki
 
-## 📌 Introdução
+### 📌 Introdução
 Bem-vindo à **P2P Rust Wiki**, um espaço dedicado ao desenvolvimento e documentação do projeto **P2P Rust**, um sistema descentralizado para compartilhamento de arquivos utilizando a linguagem **Rust**. Este projeto permite que múltiplos peers compartilhem arquivos de maneira segura e eficiente, utilizando um **Tracker central** para coordenação.
 
-## 📖 Índice
+### 📖 Índice
 1. [História da Linguagem](https://github.com/SEU_REPO/wiki/Historia-da-Linguagem)
 2. [Versões da Linguagem](https://github.com/SEU_REPO/wiki/Versoes-da-Linguagem)
 3. [Premissas](https://github.com/SEU_REPO/wiki/Premissas)
