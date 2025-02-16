@@ -1,5 +1,3 @@
-# Domínio
-
 O **P2P Rust** se concentra no desenvolvimento de um sistema **descentralizado** para compartilhamento seguro de arquivos, eliminando intermediários e proporcionando maior privacidade e eficiência.
 
 ### Aplicações do Projeto
