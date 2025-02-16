@@ -34,4 +34,4 @@ A avaliação da linguagem **Rust** para o projeto **P2P Rust** é baseada nos s
 - Rust permite a criação de **construtores personalizados** através de `impl` e métodos `new()`, proporcionando maior flexibilidade na inicialização de objetos.
 
 ---
-📢 [Voltar para a Home](https://github.com/aluizi0/projetolp/wiki/Home-Wiki)
+📢 [Voltar para a Home](https://github.com/aluizi0/projetolp/wiki/Home)
