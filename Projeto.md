@@ -17,4 +17,4 @@ O projeto **P2P Rust** consiste no desenvolvimento de um sistema descentralizado
 Este projeto visa oferecer uma solução segura e eficiente para transferência descentralizada de arquivos, com suporte a criptografia e alta disponibilidade.
 
 ---
-📢 [Voltar para a Home](https://github.com/aluizi0/projetolp/wiki/Home-Wiki)
+📢 [Voltar para a Home](https://github.com/aluizi0/projetolp/wiki/Home)
