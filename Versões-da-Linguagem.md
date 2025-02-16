@@ -9,4 +9,4 @@ Cada versão do Rust traz otimizações e novos recursos, mantendo a compatibili
 Para mais detalhes sobre as versões e suas mudanças, consulte a [documentação oficial do Rust](https://doc.rust-lang.org/stable/releases.html).
 
 ---
-📢 [Voltar para a Home](https://github.com/SEU_REPO/wiki/Home)
+📢 [Voltar para a Home](https://github.com/aluizi0/projetolp/wiki/Home)
