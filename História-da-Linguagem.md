@@ -5,4 +5,4 @@ A linguagem foi projetada com foco em **segurança de memória**, evitando vulne
 Desde seu lançamento, Rust tem sido amplamente adotado por empresas como **Google, Microsoft, AWS e Facebook**, sendo utilizado para a criação de sistemas críticos, desenvolvimento web e até em ambientes de inteligência artificial.
 
 ---
-📢 [Voltar para a Home](https://github.com/aluizi0/projetolp/wiki/Home-Wiki)
+📢 [Voltar para a Home](https://github.com/aluizi0/projetolp/wiki/Home)
