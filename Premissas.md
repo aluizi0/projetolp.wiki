@@ -9,4 +9,4 @@ O desenvolvimento do **P2P Rust** segue as seguintes diretrizes principais:
 Essas premissas garantem que o **P2P Rust** seja uma solução confiável para compartilhamento descentralizado de arquivos, priorizando segurança e eficiência.
 
 ---
-📢 [Voltar para a Home](https://github.com/aluizi0/projetolp/wiki/Home-Wiki)
+📢 [Voltar para a Home](https://github.com/aluizi0/projetolp/wiki/Home)
