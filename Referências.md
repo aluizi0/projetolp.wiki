@@ -11,4 +11,4 @@ Abaixo estão as principais fontes utilizadas para o desenvolvimento do projeto 
 Estas referências são fundamentais para a compreensão e aprimoramento do projeto **P2P Rust**.
 
 ---
-📢 [Voltar para a Home](https://github.com/aluizi0/projetolp/wiki/Home-Wiki)
+📢 [Voltar para a Home](https://github.com/aluizi0/projetolp/wiki/Home)
