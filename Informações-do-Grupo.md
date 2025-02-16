@@ -11,3 +11,4 @@
 | **Departamento**            | Ciência da Computação |
 
 ---
+📢 [Voltar para a Home](https://github.com/aluizi0/projetolp/wiki/Home)
