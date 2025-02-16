@@ -9,4 +9,4 @@ O **P2P Rust** se concentra no desenvolvimento de um sistema **descentralizado**
 Rust oferece segurança e desempenho para garantir que o **P2P Rust** seja uma solução confiável e escalável para diferentes necessidades.
 
 ---
-📢 [Voltar para a Home](https://github.com/aluizi0/projetolp/wiki/Home-Wiki)
+📢 [Voltar para a Home](https://github.com/aluizi0/projetolp/wiki/Home)
