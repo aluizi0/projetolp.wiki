@@ -1,5 +1,3 @@
-# Versões da Linguagem
-
 Rust evoluiu significativamente desde sua primeira versão estável. Aqui estão algumas das versões mais relevantes para este projeto:
 
 - **Rust 1.65** – Melhorias no sistema async/await.
